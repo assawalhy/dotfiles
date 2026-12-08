@@ -120,6 +120,9 @@ in
   boot.kernel.sysctl."vm.swappiness" = 100;
 
   networking.hostName = "nixos";
+  networking.hosts = {
+    "127.0.0.1" = [ "nixos" ];
+  };
 
   networking.networkmanager.enable = true;
 
